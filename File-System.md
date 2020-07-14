@@ -21,8 +21,8 @@
 * map of peers TempID to
 * a 5-digit running id 0-65535
 * org : string
-* deviceType <br>
-* **/p/[mmdd]/[id]**
+* deviceType <br> 
+**/p/[mmdd]/[id]**
 * Incident List
 * Start Timestamp hhMMss : 3 bytes
 * Seen Minutes : 1 byte
