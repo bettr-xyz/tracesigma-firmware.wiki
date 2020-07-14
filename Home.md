@@ -55,4 +55,4 @@ Ex Members
 -
 
 How Do I Help?
-Or if you have any inquiries, feel free to reach out to us on Facebook, LinkedIn, or use the form HERE.
+Or if you have any inquiries, feel free to reach out to us on Facebook, LinkedIn, or use the form [HERE](https://sites.google.com/view/tracestick/contact-us).
