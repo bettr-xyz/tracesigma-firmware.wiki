@@ -5,16 +5,16 @@
 * accelerometer as a reasonably natural random source/seed
 * easily add temperature sensor or pulse/ox
 * Increases power consumption
-# Radio
+### Radio
 * Randomize scan/broadcast to counter interference/dense net collision
 * Variable scan interval based on perceived density (counters collision-based losses)
 * Increase scanning frequency
 * Need more battery/power!
-* Power
+### Power
 * Add more cells by default, 80mAh cell is wimpy
 
 
-* Readings
+### Readings
 * Power Management
 * An adaptive wakeup scheme to support fast routing in sensor networks
 * Encryption
@@ -25,8 +25,8 @@
 * Multitasking
 * ESP32 Arduino: Creating a FreeRTOS task
 * How to use ESP32 Dual Core with Arduino IDE
-* Logistics
-* Manufacturing
+## Logistics
+### Manufacturing
 * Pipeline
 * 1k-3k units/day
 * target 10-100k/day ?
