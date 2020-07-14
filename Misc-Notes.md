@@ -1,5 +1,5 @@
 ## Definitions
-** Close Proximity Incident**
+### Close Proximity Incident
 * At least 30 mins within a 2m radius
 ## Engineering
 * accelerometer as a reasonably natural random source/seed
@@ -28,9 +28,9 @@
 ## Logistics
 ### Manufacturing
 * Pipeline
- * 1k-3k units/day
- * target 10-100k/day ?
+  1k-3k units/day <br>
+  target 10-100k/day ? <br>
 * Custom case
- * R&D, injection molding
+  R&D, injection molding <br>
 * QC plan
- * TBD to evaluate time/cost
+  TBD to evaluate time/cost <br>
