@@ -3,7 +3,7 @@
 
 **Sample Payloads**
 
-> From peripheral
+ From peripheral
 > {
 > "id":"xlHwr9UywlUa/WtCCqajAZp2CaIayJsGNvrX6tMS5z4iPeS4IyB/DVYa6oAOKUFcwdZJI0UcSw0HOK3d1g\u003d\u003d",
 > "mc":"SM-G950F",
