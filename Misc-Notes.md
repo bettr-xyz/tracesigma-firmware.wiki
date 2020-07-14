@@ -30,7 +30,7 @@
 * Pipeline
   1k-3k units/day <br>
   target 10-100k/day ? <br>
-* Custom case
+* Custom case <br>
   R&D, injection molding <br>
-* QC plan
+* QC plan <br>
   TBD to evaluate time/cost <br>
