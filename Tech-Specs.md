@@ -18,7 +18,7 @@ After some preliminary research we shortlist the M5StickC to be a suitable candi
 * Larger battery
 
 
-* **Power Consumption**
+**Power Consumption**
 * A 16h projected runtime gives us an average current budget of about 5mA
 
 * MCU power consumption estimation w/ modem sleep:
@@ -72,7 +72,7 @@ After some preliminary research we shortlist the M5StickC to be a suitable candi
 * Larger flash devices for longer storage (up to 16MB)
 * FLIR (for long-range temperature taking)
 * digital temperature sensor
-* ## Future Work
+## Future Work
 **Manufacturing Pipeline**
 * Small volume (<= 1000 units)
 * Use M5stick SKU
