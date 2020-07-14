@@ -28,9 +28,9 @@
 ## Logistics
 ### Manufacturing
 * Pipeline
-* 1k-3k units/day
-* target 10-100k/day ?
+ * 1k-3k units/day
+ * target 10-100k/day ?
 * Custom case
-* R&D, injection molding
+ * R&D, injection molding
 * QC plan
-* TBD to evaluate time/cost
+ * TBD to evaluate time/cost
