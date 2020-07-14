@@ -27,7 +27,7 @@
 * How to use ESP32 Dual Core with Arduino IDE
 ## Logistics
 ### Manufacturing
-* Pipeline
+* Pipeline <br>
   1k-3k units/day <br>
   target 10-100k/day ? <br>
 * Custom case <br>
