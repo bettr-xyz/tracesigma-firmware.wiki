@@ -27,9 +27,9 @@ Optionals / Future:
 * Scalable storage
 
 
-##Rough Mockup
+## Rough Mockup
 ![](https://lh6.googleusercontent.com/4W_0UdmRgvNCgkQk6FynatauDVUlItkeR2gBVnKtvp75UW_lf3WSIPR5REraYyC3gAbTmkUIWjWMeugh11lsgPxbmvCVoOsAt0vuEWXsr_fKpuR7n5na=w1280)
-##Current Members
+## Current Members
 
 * Foo Ji-Haw - Technical Program Manager
 
