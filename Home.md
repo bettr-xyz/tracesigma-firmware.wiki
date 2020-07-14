@@ -8,7 +8,7 @@ Project TraceSigma aims to develop and release open-sourced code and reference d
 
 
 ## Key Features
-* >= 7 day runtime
+* ~ 7 day runtime
 
 * BLE *Wifi *GPS
 
